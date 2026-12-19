@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-blush: #F6E5EA;
+    --baby-pink: #F2D5DF;
+    --warm-ivory: #FFF9F1;
+    --dusty-rose: #A96880;
+    --champagne-gold: #C5A16A;
+    --text-rose-brown: #573744;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-blush);
+    color: var(--text-rose-brown);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-blush);
+  }
+}
+
+.font-script {
+  font-family: 'Great Vibes', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-label {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-arabic {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "liga" 1, "calt" 1, "kern" 1;
+}
+
+/* One continuous Blush Ramadan invitation background */
+.site-continuous-bg {
+  background-color: #F6E5EA;
+  background-image: url("../assets/Blush Ramadan Wedding Invitation Background.png");
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+}
+
+/* Richer ivory stationery for clear, elegant text */
+.stationery-insert {
+  background-color: rgba(255, 249, 241, 0.88);
+  background-image: none;
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+/* Champagne gold hairline rule */
+.gold-hairline {
+  background-color: #B58B50;
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
